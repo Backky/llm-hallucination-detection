@@ -1,0 +1,14 @@
+# Versions used for the reported results (Python 3.12.13, Windows 11, RTX 5060 Laptop 8 GB)
+# Install torch first from the CUDA 12.8 index:
+#   pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0
+transformers==5.27.0
+accelerate==1.16.0
+datasets==5.2.0
+sentence-transformers==6.3.0
+scikit-learn==1.9.1
+numpy==2.5.5
+pandas==3.1.2
+matplotlib==3.11.2
+tqdm==4.70.1
+markdown  # only for make_pdf.py
